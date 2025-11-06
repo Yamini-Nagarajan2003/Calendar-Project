@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "Team Standup",
+    "date": "2025-11-05",
+    "time": "09:00",
+    "durationMinutes": 30,
+    "color": "bg-blue-300"
+  },
+  {
+    "id": 2,
+    "title": "Client Call",
+    "date": "2025-11-05",
+    "time": "09:00",
+    "durationMinutes": 60,
+    "color": "bg-green-300"
+  },
+  {
+    "id": 3,
+    "title": "Design Review",
+    "date": "2025-11-07",
+    "time": "14:00",
+    "durationMinutes": 45,
+    "color": "bg-amber-300"
+  },
+  {
+    "id": 4,
+    "title": "Project Demo",
+    "date": "2025-11-20",
+    "time": "11:00",
+    "durationMinutes": 60,
+    "color": "bg-pink-300"
+  }
+]
